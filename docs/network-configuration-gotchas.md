@@ -17,7 +17,7 @@ This will grab:
 - Disabled/stale interface IPs
 - Any non-loopback first, not necessarily the active one
 
-**Result:** Reporting `192.168.224.1` (virtual) when the actual LAN is `192.168.0.4` (Wi-Fi).
+**Result:** Reporting `192.168.224.1` (virtual) when the actual LAN is `192.168.1.10` (Wi-Fi).
 
 ## Solution: Query Active Gateway
 
